@@ -1,0 +1,8 @@
+path: /content/dataset
+train: images
+val: images
+names:
+  0: carta
+  1: tropa
+  2: torre
+  3: elixir
